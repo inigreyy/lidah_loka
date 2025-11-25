@@ -12,11 +12,11 @@
                 Lidah Loka
             </h1>
             <p class="text-lg leading-relaxed">
-                Abu Naam menghadirkan kemewahan rasa Timur Tengah melalui nasi kebuli dengan aroma rempah yang khas dan tekstur daging yang lembut, diolah dari bahan premium.
+                Lidah Loka menghadirkan kelezatan camilan Nusantara melalui cireng renyah dengan tekstur kenyal sempurna dan cita rasa yang autentik. Dibuat dari bahan pilihan, setiap gigitan membawa sensasi gurih yang memanjakan lidah dan bikin ingin lagi.
             </p>
         </div>
         <div class="flex justify-center">
-            <img src="{{ asset('storage/logolidah.png') }}" class="w-80 rounded-xl shadow-lg" alt="Hero Food">
+            <img src="{{ asset('images/lidah-loka.jpeg') }}" class="w-80 rounded-xl shadow-lg" alt="Hero Food">
         </div>
     </div>
 </section>

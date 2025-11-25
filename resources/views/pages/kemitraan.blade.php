@@ -16,7 +16,7 @@
 
             <a href="https://wa.me/6281319433350"
                class="mt-5 inline-flex items-center gap-2 bg-white text-green-600 font-bold px-6 py-3 rounded-lg shadow hover:scale-105 transition">
-                <img src="{{ asset('wa-logo.png') }}" class="w-6" alt="wa">
+                <img src="{{ asset('images/whatsapp.png') }}" class="w-6" alt="wa">
                 +6281319433350
             </a>
         </div>

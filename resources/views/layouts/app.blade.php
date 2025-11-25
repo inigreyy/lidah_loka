@@ -13,15 +13,15 @@
         <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-20">
             <!-- Logo -->
             <a href="/" class="flex items-center gap-3">
-                <img src="{{ asset('storage/logolidah.png') }}" alt="Logo Lidah Loka" class="h-14 w-14 object-contain" />
-                <span class="font-bold text-xl text-red-700">Abu Naam</span>
+                <img src="{{ asset('images/lidah-loka.jpeg') }}" alt="Logo Lidah Loka" class="h-14 w-14 object-contain" />
+                <span class="font-bold text-xl text-red-700">Lidah Loka</span>
             </a>
 
             <!-- Desktop Menu -->
             <ul class="hidden md:flex gap-8 font-semibold text-gray-700">
                 <li><a href="/" class="hover:text-red-600 transition">Home</a></li>
-                <li><a href="{{ url('/menu') }}" class="hover:text-red-600 transition">Menu</a></li>
-                <li><a href="{{ url('/profile') }}" class="hover:text-red-600 transition">Profil Kami</a></li>
+                <li><a href="{{ url('/menu') }}" class="hover:text-red-600 transition">Product</a></li>
+                <li><a href="{{ url('/profile') }}" class="hover:text-red-600 transition">Gallery</a></li>
                 <li><a href="{{ url('/kemitraan') }}" class="hover:text-red-600 transition">Kemitraan</a></li>
                 <li><a href="{{ url('/blog') }}" class="hover:text-red-600 transition">Blog</a></li>
                 <li><a href="{{ url('/kontak') }}" class="hover:text-red-600 transition">Kontak</a></li>
@@ -47,8 +47,8 @@
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-red-700">
             <ul class="flex flex-col p-4 gap-4 font-semibold text-gray-700">
                 <li><a href="/" class="hover:text-red-600 transition">Home</a></li>
-                <li><a href="{{ url('/menu') }}" class="hover:text-red-600 transition">Menu</a></li>
-                <li><a href="{{ url('/profile') }}" class="hover:text-red-600 transition">Profil Kami</a></li>
+                <li><a href="{{ url('/menu') }}" class="hover:text-red-600 transition">Product</a></li>
+                <li><a href="{{ url('/profile') }}" class="hover:text-red-600 transition">Gallery</a></li>
                 <li><a href="{{ url('/kemitraan') }}" class="hover:text-red-600 transition">Kemitraan</a></li>
                 <li><a href="{{ url('/blog') }}" class="hover:text-red-600 transition">Blog</a></li>
                 <li><a href="{{ url('/kontak') }}" class="hover:text-red-600 transition">Kontak</a></li>
@@ -77,7 +77,7 @@
         <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-10">
             <div>
                 <img src="{{ asset('storage/logolidah.png') }}" alt="Logo" class="h-16 mb-3" />
-                <p class="text-sm font-semibold">Hidangan khas Timur Tengah dengan bahan berkualitas premium.</p>
+                <p class="text-sm font-semibold">Dari Lokal untuk Selera Nasional</p>
             </div>
             <div>
                 <h3 class="font-bold text-white mb-3">Links</h3>
@@ -104,7 +104,7 @@
             </div>
         </div>
         <div class="text-center py-4 text-red-200 text-sm border-t border-red-900">
-            © 2025 Abu Naam — All rights reserved.
+            © 2025 Lidah Loka — All rights reserved.
         </div>
     </footer>
 

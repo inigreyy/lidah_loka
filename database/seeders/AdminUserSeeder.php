@@ -17,7 +17,7 @@ class AdminUserSeeder extends Seeder
             ['email' => 'admin@example.com'],
             [
                 'name' => 'Admin User',
-                'password' => Hash::make('password'), // change password as needed
+                'password' => Hash::make('password123'), // change password as needed
                 'email_verified_at' => now(),
                 'is_admin' => true, // assuming is_admin column exists to differentiate admin
             ]

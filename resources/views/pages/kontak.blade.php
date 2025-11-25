@@ -15,11 +15,11 @@
     <div class="text-center">
         <h1 class="text-5xl md:text-6xl font-extrabold text-yellow-300 drop-shadow-lg"
             style="font-family: 'Bebas Neue', sans-serif;">
-            ABU
+            LIDAH
         </h1>
         <h1 class="text-5xl md:text-6xl font-extrabold text-yellow-300 drop-shadow-lg -mt-3"
             style="font-family: 'Bebas Neue', sans-serif;">
-            NAAM
+            LOKA
         </h1>
     </div>
 
@@ -34,7 +34,7 @@
         <div class="bg-white rounded-xl shadow-lg p-8 border border-gray-200">
             
             <h3 class="text-xs font-semibold text-yellow-600 uppercase mb-2">Hubungi Kami</h3>
-            <p class="font-bold text-red-700 text-xl mb-4">Abu Naam</p>
+            <p class="font-bold text-red-700 text-xl mb-4">Lidah Loka</p>
             <p class="text-gray-600 text-sm mb-6">
                 Jika Anda mempunyai pertanyaan, silakan menghubungi kami melalui formulir kontak.
             </p>
