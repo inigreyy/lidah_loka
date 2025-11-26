@@ -52,5 +52,14 @@ Route::view('profile', 'profile')
     ->middleware(['auth'])
     ->name('profile');
 
+// Kasir
+Route::prefix('admin')->middleware('auth')->group(function() {
+    Route::get('/kasir', [KasirController::class, 'index'])->name('kasir.index');
+    Route::post('/kasir/add', [KasirController::class, 'addToCart'])->name('kasir.add');
+    Route::delete('/kasir/remove/{id}', [KasirController::class, 'removeItem'])->name('kasir.remove');
+    Route::post('/kasir/checkout', [KasirController::class, 'checkout'])->name('kasir.checkout');
+});
+
+
 require __DIR__ . '/auth.php';
 
