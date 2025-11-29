@@ -21,6 +21,30 @@
     </div>
 </section>
 
+<!-- NAVIGATION LINKS -->
+<section class="w-full bg-gray-50 py-8">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <a href="{{ url('/gallery') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <h3 class="font-semibold text-red-700">Gallery</h3>
+                <p class="text-sm text-gray-600">Lihat galeri kami</p>
+            </a>
+            <a href="{{ url('/kemitraan') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <h3 class="font-semibold text-red-700">Kemitraan</h3>
+                <p class="text-sm text-gray-600">Informasi kemitraan</p>
+            </a>
+            <a href="{{ url('/blog') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <h3 class="font-semibold text-red-700">Blog</h3>
+                <p class="text-sm text-gray-600">Artikel & berita</p>
+            </a>
+            <a href="{{ url('/kontak') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <h3 class="font-semibold text-red-700">Kontak</h3>
+                <p class="text-sm text-gray-600">Hubungi kami</p>
+            </a>
+        </div>
+    </div>
+</section>
+
 <!-- RECOMMENDATION TITLE -->
 <div class="flex justify-between items-center max-w-7xl mx-auto mt-16 mb-8 px-6">
     <h2 class="text-2xl font-bold text-red-700 tracking-wide">RECOMMENDATION</h2>
@@ -102,12 +126,32 @@
     </div>
 </section>
 
-<!-- HOURS AND LOCATION SECTION -->
-<section class="w-full bg-red-700 text-white mt-20 py-14 text-center">
-    <h2 class="text-2xl font-bold mb-4">JAM OPERASIONAL</h2>
-    <p class="text-lg">Senin – Minggu | 10:00 - 22:00</p>
-    <h3 class="text-xl font-semibold mt-6">Lokasi Kami</h3>
-    <p class="text-lg">Jl. Contoh Kuliner No. 123, Indonesia</p>
+<!-- GOOGLE MAPS SECTION -->
+<section class="w-full mt-20 relative">
+    <div class="relative w-full h-96">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.816666!3d-6.200000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x1234567890abcdef!2sJl.%20Contoh%20Kuliner%20No.%20123%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1234567890123!5m2!1sen!2sid"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Contoh+Kuliner+No.+123,+Indonesia"
+           target="_blank"
+           class="absolute inset-0 bg-transparent hover:bg-black hover:bg-opacity-10 transition-all duration-300 flex items-center justify-center">
+            <div class="bg-white bg-opacity-90 px-6 py-3 rounded-lg shadow-lg text-center">
+                <p class="text-gray-800 font-semibold">Klik untuk membuka di Google Maps</p>
+                <p class="text-sm text-gray-600">Jl. Contoh Kuliner No. 123, Indonesia</p>
+            </div>
+        </a>
+    </div>
+    <!-- HOURS INFO -->
+    <div class="w-full bg-red-700 text-white py-8 text-center">
+        <h2 class="text-2xl font-bold mb-2">JAM OPERASIONAL</h2>
+        <p class="text-lg">Senin – Minggu | 10:00 - 22:00</p>
+    </div>
 </section>
 
 <!-- ORDER CTA SECTION -->

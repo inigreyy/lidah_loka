@@ -13,11 +13,13 @@ return new class extends Migration {
         Schema::create('transaction_items', function (Blueprint $table) {
             $table->id();
             $table->foreignId('transaction_id')->constrained()->cascadeOnDelete();
-            $table->foreignId('product_id')->constrained()->cascadeOnDelete();
+
+            // FIXED → product_id diganti menu_id
+            $table->foreignId('menu_id')->constrained()->cascadeOnDelete();
+
             $table->integer('qty');
             $table->integer('subtotal');
             $table->timestamps();
-
         });
     }
 

@@ -4,6 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>@yield('title', 'Dashboard - Lidah Loka')</title>
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-white text-red-900 font-sans antialiased">
@@ -22,24 +26,51 @@
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 13h2v-2H3v2zm0-4h2V7H3v2zm0 8h2v-2H3v2zm4 0h14v-2H7v2zm0-4h14v-2H7v2zm0-6v2h14V7H7z"/></svg>
                     <span>Dashboard</span>
                 </a>
+
                 <div x-data="{ open: false }" class="space-y-1">
-                    <button @click="open = !open" type="button" class="flex items-center justify-between w-full px-4 py-3 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 font-semibold text-red-200" aria-expanded="false" :aria-expanded="open.toString()">
+                    <button @click="open = !open" type="button"
+                        class="flex items-center justify-between w-full px-4 py-3 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 font-semibold text-red-200"
+                        aria-expanded="false" :aria-expanded="open.toString()">
                         <span class="flex items-center gap-3">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 4v16m8-8H4"/></svg>
                             Konten Website
                         </span>
-                        <svg :class="{ 'rotate-90': open }" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transform transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        <svg :class="{ 'rotate-90': open }" xmlns="http://www.w3.org/2000/svg"
+                            class="h-4 w-4 transform transition-transform duration-200"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
                     </button>
+
                     <div x-show="open" class="flex flex-col pl-12 space-y-1 mt-2" x-cloak>
                         <a href="{{ route('admin.tables.menu.index') }}" class="px-4 py-2 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 text-red-200">Menu</a>
                         <a href="{{ route('admin.tables.testimonials.index') }}" class="px-4 py-2 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 text-red-200">Testimonials</a>
+                        <a href="{{ route('admin.tables.gallery.index') }}" class="px-4 py-2 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 text-red-200">Gallery</a>
+                        <a href="{{ route('admin.tables.blog.index') }}" class="px-4 py-2 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 text-red-200">Blog</a>
                     </div>
                 </div>
 
-                <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 text-red-200 font-semibold select-none cursor-not-allowed opacity-50">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10h-2V6h-2v4H7v2h4v4h2v-4h2z"/></svg>
-                    Reservasi
-                </a>
+                <div x-data="{ open: false }" class="space-y-1">
+                    <button @click="open = !open" type="button"
+                        class="flex items-center justify-between w-full px-4 py-3 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 font-semibold {{ request()->routeIs('admin.tables.kasir.*') ? 'bg-white text-red-900' : 'text-red-200' }}"
+                        aria-expanded="false" :aria-expanded="open.toString()">
+                        <span class="flex items-center gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 4v16m8-8H4"/></svg>
+                            Manajemen Kasir
+                        </span>
+                        <svg :class="{ 'rotate-90': open }" xmlns="http://www.w3.org/2000/svg"
+                            class="h-4 w-4 transform transition-transform duration-200"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+
+                    <div x-show="open" class="flex flex-col pl-12 space-y-1 mt-2" x-cloak>
+                        <a href="{{ route('admin.tables.kasir.index') }}" class="px-4 py-2 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 {{ request()->routeIs('admin.tables.kasir.index') ? 'bg-white text-red-900' : 'text-red-200' }}">Kasir</a>
+                        <a href="{{ route('admin.tables.kasir.report') }}" class="px-4 py-2 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 {{ request()->routeIs('admin.tables.kasir.report') ? 'bg-white text-red-900' : 'text-red-200' }}">Laporan</a>
+                    </div>
+                </div>
+
                 <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-md hover:bg-white hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 text-red-200 font-semibold select-none cursor-not-allowed opacity-50">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18v-4h4v4h-4z"/></svg>
                     Pengaturan

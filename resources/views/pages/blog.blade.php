@@ -6,63 +6,63 @@
 
 <div class="max-w-7xl mx-auto px-6 py-14">
 
-    <!-- Header -->
+    <!-- HEADER -->
     <div class="text-center mb-12">
         <h1 class="text-4xl md:text-5xl font-extrabold text-red-700 drop-shadow">
-            Blog & Artikel
+            Blog Kami
         </h1>
-        <p class="text-gray-600 mt-2 text-sm md:text-base">
-            Temukan informasi menarik seputar kuliner Timur Tengah & Abu Naam
+        <p class="text-gray-600 text-sm md:text-base mt-2">
+            Baca artikel menarik tentang kuliner dan budaya Timur Tengah
         </p>
-        <div class="w-32 h-1 bg-red-700 mt-4 mx-auto rounded-full"></div>
+        <div class="w-32 h-1 bg-red-700 mx-auto mt-4 rounded-full"></div>
     </div>
 
-    <!-- Blog List -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+    @if($blogs->count() > 0)
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-        @foreach (range(1, 6) as $blog)
-        <article class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+            @foreach ($blogs as $blog)
+            <div class="relative bg-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
 
-            <!-- Thumbnail -->
-            <div class="h-48 w-full overflow-hidden">
-                <img src="https://picsum.photos/600/400?random={{ $blog }}"
-                     class="w-full h-full object-cover"
-                     alt="Blog Thumbnail">
-            </div>
-
-            <!-- Content -->
-            <div class="p-5">
-
-                <!-- Category -->
-                <span class="bg-red-100 text-red-700 text-xs px-3 py-1 rounded-full font-semibold">
-                    Kuliner
-                </span>
-
-                <h2 class="font-bold text-xl text-gray-900 mt-3 mb-2 hover:text-red-700 transition">
-                    Judul Artikel {{ $blog }}
-                </h2>
-
-                <p class="text-gray-600 text-sm mb-4">
-                    Ini adalah cuplikan singkat artikel untuk menarik perhatian pembaca. Klik untuk membaca selengkapnya...
-                </p>
-
-                <div class="flex justify-between items-center text-sm text-gray-500 mb-4">
-                    <span>📅 23 Nov 2025</span>
-                    <span>✍️ Admin</span>
+                <!-- Blog Image -->
+                <div class="w-full h-56 overflow-hidden">
+                    @if ($blog->image)
+                        <img src="{{ $blog->image_url }}"
+                             alt="{{ $blog->title }}"
+                             class="w-full h-full object-cover">
+                    @else
+                        <img src="{{ asset('blog.jpg') }}"
+                             alt="{{ $blog->title }}"
+                             class="w-full h-full object-cover">
+                    @endif
                 </div>
 
-                <!-- CTA -->
-                <a href="#"
-                   class="inline-block text-white bg-red-600 px-5 py-2 rounded-full font-semibold hover:bg-red-700 transition">
-                    Baca Selengkapnya
-                </a>
+                <!-- Content -->
+                <div class="p-5">
+                    <h2 class="font-bold text-xl text-red-700 mb-2">
+                        {{ $blog->title }}
+                    </h2>
 
+                    <p class="text-gray-700 text-sm mb-4 h-16 line-clamp-3">
+                        {{ Str::limit($blog->content, 100) }}
+                    </p>
+
+                    <!-- CTA Button -->
+                    <a href="{{ route('blog.show', $blog) }}"
+                       class="inline-block text-white bg-red-600 px-5 py-2 rounded-full font-semibold hover:bg-red-700 transition">
+                        Baca Selengkapnya
+                    </a>
+
+                </div>
             </div>
+            @endforeach
 
-        </article>
-        @endforeach
+        </div>
 
-    </div>
+    @else
+        <p class="text-center text-red-700 font-semibold text-lg my-14">
+            Blog belum tersedia.
+        </p>
+    @endif
 
 </div>
 

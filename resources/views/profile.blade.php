@@ -84,6 +84,27 @@
 </section>
 
 
+<!-- GALLERY SECTION -->
+@if($galleries->count() > 0)
+<section class="max-w-7xl mx-auto px-6 mt-14">
+    <h2 class="text-3xl font-bold text-red-700 mb-10 text-center">Galeri Kami</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        @foreach($galleries as $gallery)
+        <div class="bg-white rounded-xl shadow border overflow-hidden">
+            <img src="{{ $gallery->image_url }}" alt="{{ $gallery->title }}"
+                 class="w-full h-48 object-cover">
+            <div class="p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">{{ $gallery->title }}</h3>
+                <p class="text-gray-600 text-sm">{{ \Illuminate\Support\Str::limit($gallery->description, 100) }}</p>
+            </div>
+        </div>
+        @endforeach
+    </div>
+</section>
+@endif
+
+
 <!-- CTA -->
 <section class="text-center my-20">
     <a href="https://wa.me/628113943350" target="_blank"

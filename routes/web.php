@@ -9,6 +9,8 @@ Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/menu', [HomeController::class, 'menu'])->name('menu');
 Route::get('/kemitraan', [HomeController::class, 'kemitraan'])->name('kemitraan');
 Route::get('/blog', [HomeController::class, 'blog'])->name('blog');
+Route::get('/blog/{blog}', [HomeController::class, 'showBlog'])->name('blog.show');
+Route::get('/gallery', [HomeController::class, 'gallery'])->name('gallery');
 Route::get('/kontak', [HomeController::class, 'kontak'])->name('kontak');
 
 // Dashboard Laravel default
@@ -36,6 +38,14 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('admin/tables/testimonials', \App\Http\Controllers\Admin\TestimonialsController::class)
         ->names('admin.tables.testimonials');
 
+    // GALLERY CRUD
+    Route::resource('admin/tables/gallery', \App\Http\Controllers\Admin\GalleriesController::class)
+        ->names('admin.tables.gallery');
+
+    // BLOG CRUD
+    Route::resource('admin/tables/blog', \App\Http\Controllers\Admin\BlogsController::class)
+        ->names('admin.tables.blog');
+
     /**
      * LOGOUT MANUAL
      */
@@ -48,16 +58,20 @@ Route::middleware(['auth'])->group(function () {
 });
 
 // Profile Page
-Route::view('profile', 'profile')
+Route::get('profile', [HomeController::class, 'profile'])
     ->middleware(['auth'])
     ->name('profile');
 
-// Kasir
-Route::prefix('admin')->middleware('auth')->group(function() {
-    Route::get('/kasir', [KasirController::class, 'index'])->name('kasir.index');
-    Route::post('/kasir/add', [KasirController::class, 'addToCart'])->name('kasir.add');
-    Route::delete('/kasir/remove/{id}', [KasirController::class, 'removeItem'])->name('kasir.remove');
-    Route::post('/kasir/checkout', [KasirController::class, 'checkout'])->name('kasir.checkout');
+// KASIR ROUTES
+Route::middleware('auth')->group(function() {
+    Route::get('admin/tables/kasir', [\App\Http\Controllers\Admin\KasirController::class, 'index'])->name('admin.tables.kasir.index');
+    Route::post('admin/tables/kasir/add', [\App\Http\Controllers\Admin\KasirController::class, 'addToCart'])->name('admin.tables.kasir.addToCart');
+    Route::put('admin/kasir/update/{id}/{type}', [\App\Http\Controllers\Admin\KasirController::class, 'updateQty'])->name('admin.tables.kasir.updateQty');
+    Route::delete('admin/kasir/remove/{id}', [\App\Http\Controllers\Admin\KasirController::class, 'removeItem'])->name('admin.tables.kasir.removeItem');
+    Route::post('admin/tables/kasir/clear', [\App\Http\Controllers\Admin\KasirController::class, 'clearCart'])->name('admin.tables.kasir.clear');
+    Route::post('admin/tables/kasir/checkout', [\App\Http\Controllers\Admin\KasirController::class, 'checkout'])->name('admin.tables.kasir.checkout');
+    Route::get('admin/tables/kasir/cart-data', [\App\Http\Controllers\Admin\KasirController::class, 'cartData'])->name('admin.tables.kasir.cartData');
+    Route::get('admin/tables/kasir/report', [\App\Http\Controllers\Admin\KasirController::class, 'salesReport'])->name('admin.tables.kasir.report');
 });
 
 

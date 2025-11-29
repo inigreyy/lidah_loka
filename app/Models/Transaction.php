@@ -6,5 +6,10 @@ use Illuminate\Database\Eloquent\Model;
 
 class Transaction extends Model
 {
-    //
+    protected $fillable = ['total', 'payment', 'change'];
+
+    public function items()
+    {
+        return $this->hasMany(TransactionItem::class);
+    }
 }
