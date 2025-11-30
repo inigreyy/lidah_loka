@@ -90,14 +90,14 @@
             <div>
                 <h3 class="font-bold text-white mb-3">Follow Us</h3>
                 <ul class="space-y-2">
-                    <li>Instagram: <b>@abunaam.id</b></li>
-                    <li>Tiktok: <b>@abunaam.id</b></li>
-                    <li>WhatsApp: <b>0811-2346-377</b></li>
+                    <li>Instagram: <b>@lidahloka.id</b></li>
+                    <li>Tiktok: <b>@lidahloka.id</b></li>
+                    <li>WhatsApp: <b>0815-8764-271</b></li>
                 </ul>
             </div>
             <div>
                 <h3 class="font-bold text-white mb-3">Our Location</h3>
-                <iframe src="https://maps.google.com/maps?q=Jakarta&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                <iframe src="https://www.google.com/maps/place/Teluk+Pinang/@-6.6816574,106.8468418,823m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2e69c90c2a9cb309:0xf83f429d575d083c!8m2!3d-6.6816628!4d106.8517127!16s%2Fg%2F11nxsg2ynd?authuser=0&entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D"
                         class="w-full h-32 rounded-lg border border-red-900"
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"></iframe>

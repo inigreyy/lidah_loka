@@ -12,7 +12,7 @@
             Blog Kami
         </h1>
         <p class="text-gray-600 text-sm md:text-base mt-2">
-            Baca artikel menarik tentang kuliner dan budaya Timur Tengah
+            Baca artikel menarik tentang Produk Menarik Dari Lidah Loka
         </p>
         <div class="w-32 h-1 bg-red-700 mx-auto mt-4 rounded-full"></div>
     </div>

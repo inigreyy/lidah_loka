@@ -17,7 +17,7 @@
         <!-- Sidebar -->
         <aside class="w-64 bg-red-800 text-white shadow-lg flex flex-col overflow-y-auto z-30">
             <div class="flex items-center gap-4 px-6 py-4 border-b border-red-700 flex-shrink-0">
-                <img src="{{ asset('assets/img/logo.jpg') }}" alt="Logo" class="w-12 h-12 rounded-md object-cover border-2 border-white" />
+                <img src="{{ asset('images/lidah-loka.jpeg') }}" alt="Logo" class="w-12 h-12 rounded-md object-cover border-2 border-white" />
                 <div class="text-lg font-bold select-none">Lidah Loka<br /><span class="text-red-300 text-sm font-normal">Admin Panel</span></div>
             </div>
 

@@ -16,7 +16,7 @@
             </p>
         </div>
         <div class="flex justify-center">
-            <img src="{{ asset('images/lidah-loka.jpeg') }}" class="w-80 rounded-xl shadow-lg" alt="Hero Food">
+            <img src="{{ asset('images/cireng-home.jpg') }}" class="w-80 rounded-xl shadow-lg" alt="Hero Food">
         </div>
     </div>
 </section>
@@ -104,7 +104,7 @@
 <section class="max-w-6xl mx-auto px-6 mt-20 text-center">
     <h2 class="text-2xl font-bold text-red-700 mb-6">ABOUT US</h2>
     <p class="text-gray-700 leading-relaxed max-w-3xl mx-auto">
-        Kami hadir untuk memberikan pengalaman menikmati hidangan otentik Timur Tengah dengan cita rasa premium.
+        Kami hadir untuk memberikan pengalaman menikmati hidangan otentik sunda dengan cita rasa premium.
         Dengan bahan-bahan berkualitas dan resep turun-temurun, Lidah Loka berkomitmen menyajikan makanan yang memuaskan,
         mengenyangkan, dan penuh kehangatan.
     </p>
@@ -143,7 +143,7 @@
            class="absolute inset-0 bg-transparent hover:bg-black hover:bg-opacity-10 transition-all duration-300 flex items-center justify-center">
             <div class="bg-white bg-opacity-90 px-6 py-3 rounded-lg shadow-lg text-center">
                 <p class="text-gray-800 font-semibold">Klik untuk membuka di Google Maps</p>
-                <p class="text-sm text-gray-600">Jl. Contoh Kuliner No. 123, Indonesia</p>
+                <p class="text-sm text-gray-600">Jl. Veteran 2, Kec. Ciawi, Kp. TelukPinang, Bogor</p>
             </div>
         </a>
     </div>
@@ -158,7 +158,7 @@
 <section class="max-w-4xl mx-auto mt-16 mb-24 px-6 text-center">
     <h2 class="text-2xl font-bold text-red-700 mb-3">Pesan Sekarang!</h2>
     <p class="text-gray-600 mb-6">
-        Nikmati kelezatan nasi kebuli dengan mudah. Klik tombol di bawah ini 👇
+        Nikmati kelezatan Cireng dengan mudah. Klik tombol di bawah ini 👇
     </p>
     <a href="{{ url('/menu') }}"
        class="bg-yellow-500 hover:bg-yellow-600 text-white px-8 py-3 rounded-lg text-lg font-bold transition">

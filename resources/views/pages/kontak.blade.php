@@ -43,7 +43,7 @@
 
             <div class="flex items-center gap-3">
                 <div class="bg-red-600 text-white w-10 h-10 flex items-center justify-center rounded-lg">✉️</div>
-                <p class="text-gray-700 text-sm">abunaam01@gmail.com</p>
+                <p class="text-gray-700 text-sm">lidahloka12@gmail.com</p>
             </div>
 
         </div>

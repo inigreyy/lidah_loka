@@ -7,7 +7,7 @@
 <!-- HERO SECTION -->
 <section class="w-full bg-red-700 relative">
     <div class="max-w-7xl mx-auto px-6 py-20 flex flex-col items-center justify-center text-white">
-        <h1 class="text-5xl font-extrabold mb-3 tracking-wider drop-shadow-lg">ABU NAAM</h1>
+        <h1 class="text-5xl font-extrabold mb-3 tracking-wider drop-shadow-lg">Lidah Loka</h1>
         <p class="text-center max-w-3xl text-lg leading-relaxed">
             Hadir membawa cita rasa khas Timur Tengah. Dengan bumbu otentik pilihan serta 
             kualitas bahan premium menjadikan setiap hidangan penuh kenikmatan.
@@ -24,8 +24,8 @@
     <div class="bg-white border rounded-xl shadow p-6">
         <h2 class="text-red-700 font-bold text-lg mb-3 border-b pb-2">Tentang Kami</h2>
         <p class="text-gray-700 leading-relaxed">
-            Abu Naam berkomitmen menyajikan hidangan dengan rempah yang kuat dan rasa otentik 
-            khas Timur Tengah seperti kebuli, mandi, dan berbagai varian nasi berbumbu.
+            Lidah Loka berkomitmen menyajikan hidangan dengan rempah yang kuat dan rasa otentik 
+            khas Sunda seperti Cireng.
             <br><br>
             Kami mengutamakan kualitas premium mulai dari pemilihan bahan baku 
             hingga standar kebersihan dan penyajian demi memberikan pengalaman terbaik.
@@ -36,7 +36,7 @@
     <div class="bg-white border rounded-xl shadow p-6">
         <h2 class="text-red-700 font-bold text-lg mb-3 border-b pb-2">Visi & Misi</h2>
         <ul class="list-disc list-inside text-gray-700 space-y-2">
-            <li>Menjadi restoran nasi berbumbu terbaik di Indonesia</li>
+            <li>Menjadi Cireng terbaik di Indonesia</li>
             <li>Menyajikan cita rasa autentik dan berkualitas premium</li>
             <li>Memberikan pelayanan terbaik dan cepat</li>
             <li>Mengembangkan jaringan mitra di seluruh Indonesia</li>
@@ -48,7 +48,7 @@
 
 <!-- WHY CHOOSE US -->
 <section class="max-w-7xl mx-auto px-6 mt-14 text-center">
-    <h2 class="text-3xl font-bold text-red-700 mb-10">Mengapa Memilih Abu Naam?</h2>
+    <h2 class="text-3xl font-bold text-red-700 mb-10">Mengapa Memilih Lidah Loka?</h2>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
@@ -62,7 +62,7 @@
         <div class="bg-white p-6 rounded-xl shadow border">
             <h4 class="font-bold text-gray-700 mb-2">Chef Berpengalaman</h4>
             <p class="text-gray-600 text-sm">
-                Dimasak oleh chef terbaik di bidang masakan Timur Tengah.
+                Dimasak oleh chef terbaik di bidang masakan Sunda.
             </p>
         </div>
 

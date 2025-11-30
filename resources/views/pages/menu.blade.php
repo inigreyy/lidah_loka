@@ -12,7 +12,7 @@
             Menu Kami
         </h1>
         <p class="text-gray-600 text-sm md:text-base mt-2">
-            Pilih menu favoritmu dan nikmati kelezatan rasa khas Timur Tengah
+            Pilih menu favoritmu dan nikmati kelezatan rasa cireng yang menggugah selera
         </p>
         <div class="w-32 h-1 bg-red-700 mx-auto mt-4 rounded-full"></div>
     </div>
