@@ -33,12 +33,12 @@
 
             <div class="flex items-center gap-3 mb-5">
                 <div class="bg-red-600 text-white w-10 h-10 flex items-center justify-center rounded-lg">📞</div>
-                <p class="text-gray-700 text-sm">089502669582</p>
+                <p class="text-gray-700 text-sm">08158764271</p>
             </div>
 
             <div class="flex items-center gap-3 mb-5">
                 <div class="bg-red-600 text-white w-10 h-10 flex items-center justify-center rounded-lg">📍</div>
-                <p class="text-gray-700 text-sm">Jl. Raya Puncak, Cisarua - Bogor.</p>
+                <p class="text-gray-700 text-sm">Jl. Veteran 2, Teluk Pinag - Bogor.</p>
             </div>
 
             <div class="flex items-center gap-3">

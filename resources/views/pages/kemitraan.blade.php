@@ -23,7 +23,7 @@
 
         <div class="order-1 md:order-2 flex justify-center">
             <div class="relative">
-                <img src="{{ asset('hero-food.jpg') }}"
+                <img src="{{ asset('images/foto-owner.jpg') }}"
                      class="rounded-full w-60 h-60 object-cover border-4 border-yellow-400 shadow-xl">
             </div>
         </div>

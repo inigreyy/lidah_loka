@@ -9,7 +9,7 @@
     <div class="max-w-7xl mx-auto px-6 py-20 flex flex-col items-center justify-center text-white">
         <h1 class="text-5xl font-extrabold mb-3 tracking-wider drop-shadow-lg">Lidah Loka</h1>
         <p class="text-center max-w-3xl text-lg leading-relaxed">
-            Hadir membawa cita rasa khas Timur Tengah. Dengan bumbu otentik pilihan serta 
+            Hadir membawa cita rasa khas Sunda. Dengan bumbu otentik pilihan serta 
             kualitas bahan premium menjadikan setiap hidangan penuh kenikmatan.
         </p>
         <img src="/hero-food.png" class="w-72 mt-8 rounded-xl shadow-xl" alt="">
