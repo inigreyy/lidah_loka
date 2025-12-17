@@ -62,6 +62,12 @@ Route::get('profile', [HomeController::class, 'profile'])
     ->middleware(['auth'])
     ->name('profile');
 
+Route::get('/migrate', function () {
+    Artisan::call('migrate', ['--force' => true]);
+    return 'MIGRATION DONE';
+});
+
+
 // KASIR ROUTES
 Route::middleware('auth')->group(function() {
     Route::get('admin/tables/kasir', [\App\Http\Controllers\Admin\KasirController::class, 'index'])->name('admin.tables.kasir.index');
