@@ -11,49 +11,43 @@ class HomeController extends Controller
 {
     public function index()
     {
-        $menus = Menu::all();
-        $testimonials = Testimonial::all();
-        return view('welcome', compact('menus', 'testimonials'));
+        return view('home');
     }
 
     public function menu()
     {
-        $menus = Menu::all();
-        return view('pages.menu', compact('menus'));
+        return view('menu');
     }
 
     public function kemitraan()
     {
-        return view('pages.kemitraan');
+        return view('kemitraan');
     }
 
     public function blog()
     {
-        $blogs = Blog::orderBy('id', 'DESC')->paginate(10);
-        return view('pages.blog', compact('blogs'));
+        return view('blog');
     }
 
-    public function showBlog($id)
+    public function showBlog($blog)
     {
-        $blog = Blog::findOrFail($id);
-        return view('pages.blog-detail', compact('blog'));
+        return view('blog-show', [
+            'blog' => $blog
+        ]);
     }
 
     public function gallery()
     {
-        $galleries = Gallery::orderBy('id', 'DESC')->paginate(10);
-        return view('pages.gallery', compact('galleries'));
+        return view('gallery');
     }
 
     public function kontak()
     {
-        $menus = Menu::all();
-        return view('pages.kontak', compact('menus'));
+        return view('kontak');
     }
 
     public function profile()
     {
-        $galleries = Gallery::orderBy('id', 'DESC')->get();
-        return view('profile', compact('galleries'));
+        return view('profile');
     }
 }
